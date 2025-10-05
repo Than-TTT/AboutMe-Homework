@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thanh Thành's Portfolio</title>
+
+    <!-- favicon -->
+    <!-- <link
+      rel="shortcut icon"
+      href="./assets/images/1.jpg"
+      type="image/x-icon"
+    /> -->
+
+    <!-- custom css link -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- google font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <main>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <!-- <figure class="avatar-box"> -->
+          <img
+            src="./assets/img/thanhthanh1.jpg"
+            alt="thanhthanh_img"
+            width="200"
+          />
+          <!-- </figure> -->
+
+          <div class="info-content">
+            <h1 class="name" title="tuantusocial">TRUONG THANH THANH</h1>
+
+            <p class="title">Freelancer</p>
+          </div>
+
+          <!-- <button class="info_more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button> -->
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="person-outline"></ion-icon>
+              </div>
+              <div class="contact-info">
+                <p class="contact-title">Student ID</p>
+                <p class="contact-text">23133069</p>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a
+                  href="/cdn-cgi/l/email-protection#b0c4c5d1dec4c59ed3d1c2d5d5c2f0d7ddd1d9dc9ed3dfdd"
+                  class="contact-link"
+                  title="thanhkhung_1402@gmail.com"
+                  ><span
+                    class="__cf_email__"
+                    data-cfemail="611514000f15144f02001304041321060c00080d4f020e0c"
+                    >[thanhkhung_1402@gmail.com]</span
+                  ></a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="#" class="contact-link">+(84) 96155xxxx</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Birthday</p>
+
+                <time datetime="2005-02-14">Feb 14</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Ho Chi Minh City, Vietnam</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a
+                href="https://www.facebook.com/thanhthanh.truong.39982631"
+                class="social-link"
+              >
+                <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+            </li>
+            <li class="social-item">
+              <a
+                href="https://www.instagram.com/_than.1402?fbclid=IwY2xjawNOw8NleHRuA2FlbQIxMABicmlkETFORzg3M1NVbFlXOEliN0pzAR7kCLGpKEg5DS83lROEAvOzg-qVyY6iSq3HmR8FTOyWC8hK0kG7omuxMh5pPQ_aem_eF_-8A8AUxKivGjsPga_Vw"
+                class="social-link"
+              >
+                <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #ABOUT
+      -->
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+              Hello! I am a Data Engineering student, passionate about data
+              processing and analysis. I am always eager to explore new
+              technologies, especially in programming, data exploitation, and
+              information security.
+            </p>
+          </section>
+
+          <!--
+          - weekly projects
+        -->
+
+          <section class="weekly-projects">
+            <h3 class="h3 weekly-projects-title">Weekly Projects</h3>
+
+            <div class="projects-scroll-container">
+              <ul class="weekly-projects-list has-scrollbar">
+                <li class="weekly-project-item">
+                  <div class="project-card">
+                    <div class="project-card-header">
+                      <span class="week-badge">Week 2</span>
+                      <span class="project-date">Aug 25-31</span>
+                    </div>
+                    <h4 class="project-card-title">Web EmailList</h4>
+                    <p class="project-card-desc">
+                      Tạo ứng dụng web cùng với giao diện cơ bản với JSP và
+                      Servlet, form input đơn giản
+                    </p>
+                    <div class="project-card-links">
+                      <a
+                        href="https://ch08-thanhthanh.onrender.com"
+                        class="demo-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/Than-TTT/ch08"
+                        class="code-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="code-outline"></ion-icon>
+                        <span>Source Code</span>
+                      </a>
+                    </div>
+                    <div class="project-card-tech">
+                      <span class="tech-tag">JSP</span>
+                      <span class="tech-tag">Servlet</span>
+                      <span class="tech-tag">HTML</span>
+                      <span class="tech-tag">CSS</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="weekly-project-item">
+                  <div class="project-card">
+                    <div class="project-card-header">
+                      <span class="week-badge">Week 3</span>
+                      <span class="project-date">Sep 01-07</span>
+                    </div>
+                    <h4 class="project-card-title">Survey</h4>
+                    <p class="project-card-desc">
+                      Cải thiện giao diện và thêm các thông tin
+                    </p>
+                    <div class="project-card-links">
+                      <a
+                        href="https://web-email-than.onrender.com/"
+                        class="demo-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/Than-TTT/Web_Email_than"
+                        class="code-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="code-outline"></ion-icon>
+                        <span>Source Code</span>
+                      </a>
+                    </div>
+                    <div class="project-card-tech">
+                      <span class="tech-tag">JSP</span>
+                      <span class="tech-tag">Servlet</span>
+                      <span class="tech-tag">HTML</span>
+                      <span class="tech-tag">CSS</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="weekly-project-item">
+                  <div class="project-card">
+                    <div class="project-card-header">
+                      <span class="week-badge">Week 4</span>
+                      <span class="project-date">Sep 08-14</span>
+                    </div>
+                    <h4 class="project-card-title">Shopping Cart</h4>
+                    <p class="project-card-desc">
+                      Tạo các chức năng của một giỏ hàng
+                    </p>
+                    <div class="project-card-links">
+                      <a
+                        href="https://cdshopping.onrender.com/"
+                        class="demo-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/Than-TTT/CDShopping"
+                        class="code-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="code-outline"></ion-icon>
+                        <span>Source Code</span>
+                      </a>
+                    </div>
+                    <div class="project-card-tech">
+                      <span class="tech-tag">JSP</span>
+                      <span class="tech-tag">Servlet</span>
+                      <span class="tech-tag">Session</span>
+                      <span class="tech-tag">Cookies</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="weekly-project-item">
+                  <div class="project-card">
+                    <div class="project-card-header">
+                      <span class="week-badge">Week 5</span>
+                      <span class="project-date">Sep 15-21</span>
+                    </div>
+                    <h4 class="project-card-title">Download CD</h4>
+                    <p class="project-card-desc">Tải các bản nhạc</p>
+                    <div class="project-card-links">
+                      <a
+                        href="https://cddownload-thanh-thanh.onrender.com/"
+                        class="demo-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/Than-TTT/CDDownload"
+                        class="code-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="code-outline"></ion-icon>
+                        <span>Source Code</span>
+                      </a>
+                    </div>
+                    <div class="project-card-tech">
+                      <span class="tech-tag">JSP</span>
+                      <span class="tech-tag">Servlet</span>
+                      <span class="tech-tag">File Upload</span>
+                      <span class="tech-tag">AJAX</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="weekly-project-item">
+                  <div class="project-card">
+                    <div class="project-card-header">
+                      <span class="week-badge">Week 6</span>
+                      <span class="project-date">Sep 22-28</span>
+                    </div>
+                    <h4 class="project-card-title">Database Integration</h4>
+                    <p class="project-card-desc">
+                      Kết nối database MySQL, CRUD operations với JPA
+                    </p>
+                    <div class="project-card-links">
+                      <a
+                        href="https://webemail-jpa.onrender.com"
+                        class="demo-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/Than-TTT/WebEmail_JPA"
+                        class="code-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="code-outline"></ion-icon>
+                        <span>Source Code</span>
+                      </a>
+                    </div>
+                    <div class="project-card-tech">
+                      <span class="tech-tag">JSP</span>
+                      <span class="tech-tag">Servlet</span>
+                      <span class="tech-tag">JDA</span>
+                      <span class="tech-tag">JDBC</span>
+                      <span class="tech-tag">SSMS</span>
+                      <span class="tech-tag">POSTGRESQL</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="weekly-project-item">
+                  <div class="project-card">
+                    <div class="project-card-header">
+                      <span class="week-badge">Week 6</span>
+                      <span class="project-date">Sep 22-28</span>
+                    </div>
+                    <h4 class="project-card-title">User Management System</h4>
+                    <p class="project-card-desc">
+                      Hệ thống quản lý user với authentication và authorization
+                    </p>
+                    <div class="project-card-links">
+                      <a
+                        href="https://ch13-ex2-adminedituser.onrender.com"
+                        class="demo-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/Than-TTT/AdminEditUser"
+                        class="code-link"
+                        target="_blank"
+                      >
+                        <ion-icon name="code-outline"></ion-icon>
+                        <span>Source Code</span>
+                      </a>
+                    </div>
+                    <div class="project-card-tech">
+                      <span class="tech-tag">JSP</span>
+                      <span class="tech-tag">Servlet</span>
+                      <span class="tech-tag">JDBC</span>
+                      <span class="tech-tag">JPA</span>
+                      <span class="tech-tag">POSTGRESQL</span>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </article>
+
+        <!--
+        - #RESUME
+      -->
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  HCMUTE - Ho Chi Minh City University of Technology and
+                  Education
+                </h4>
+
+                <span>2023 — Now</span>
+
+                <p class="timeline-text">Cyber Security Engineer</p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">High School</h4>
+
+                <span>2021 — 2023</span>
+
+                <p class="timeline-text">CƯ M'GAR High School</p>
+              </li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!--
+      - custom js link
+    -->
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script src="./assets/js/script.js"></script>
+
+    <!--
+      - ionicon link
+    -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+
+    <!--
+      - Navigation Fix Script
+    -->
+    <script>
+      // Fix navigation functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const navigationLinks = document.querySelectorAll("[data-nav-link]");
+        const pages = document.querySelectorAll("[data-page]");
+
+        // Add event to all nav links
+        for (let i = 0; i < navigationLinks.length; i++) {
+          navigationLinks[i].addEventListener("click", function () {
+            // Remove active class from all pages and links
+            for (let j = 0; j < pages.length; j++) {
+              pages[j].classList.remove("active");
+              navigationLinks[j].classList.remove("active");
+            }
+
+            // Add active class to clicked page and link
+            const targetPage = this.innerHTML.toLowerCase();
+            for (let j = 0; j < pages.length; j++) {
+              if (targetPage === pages[j].dataset.page) {
+                pages[j].classList.add("active");
+                this.classList.add("active");
+                window.scrollTo(0, 0);
+                break;
+              }
+            }
+          });
+        }
+
+        // Initialize first page as active
+        if (pages.length > 0 && navigationLinks.length > 0) {
+          pages[0].classList.add("active");
+          navigationLinks[0].classList.add("active");
+        }
+      });
+    </script>
+
+    <!--
+      - Firebase SDK
+    -->
+    <script type="module">
+      // Import the functions you need from the SDKs you need
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+      import {
+        getFirestore,
+        collection,
+        addDoc,
+        serverTimestamp,
+      } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+      import firebaseConfig from "./assets/js/firebase-config.js";
+
+      // Initialize Firebase
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+
+      // Contact form handling
+      document.addEventListener("DOMContentLoaded", function () {
+        const contactForm = document.getElementById("contactForm");
+        const successMessage = document.getElementById("successMessage");
+        const errorMessage = document.getElementById("errorMessage");
+
+        if (contactForm) {
+          contactForm.addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = new FormData(contactForm);
+            const fullname = formData.get("fullname");
+            const email = formData.get("email");
+            const message = formData.get("message");
+
+            // Validate form data
+            if (!fullname || !email || !message) {
+              showError("Vui lòng điền đầy đủ thông tin!");
+              return;
+            }
+
+            try {
+              // Add document to Firestore
+              const docRef = await addDoc(collection(db, "contacts"), {
+                fullname: fullname,
+                email: email,
+                message: message,
+                timestamp: serverTimestamp(),
+              });
+
+              // Show success message
+              showSuccess("Cảm ơn bạn! Tin nhắn đã được gửi thành công.");
+
+              // Reset form
+              contactForm.reset();
+            } catch (error) {
+              console.error("Error adding document: ", error);
+
+              // Show error message
+              showError(
+                "Xin lỗi! Có lỗi xảy ra khi gửi tin nhắn. Vui lòng thử lại."
+              );
+            }
+          });
+        }
+
+        function showSuccess(message) {
+          if (successMessage) {
+            successMessage.querySelector("p").textContent = message;
+            successMessage.style.display = "block";
+            errorMessage.style.display = "none";
+
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+              successMessage.style.display = "none";
+            }, 5000);
+          }
+        }
+
+        function showError(message) {
+          if (errorMessage) {
+            errorMessage.querySelector("p").textContent = message;
+            errorMessage.style.display = "block";
+            successMessage.style.display = "none";
+
+            // Hide error message after 5 seconds
+            setTimeout(() => {
+              errorMessage.style.display = "none";
+            }, 5000);
+          }
+        }
+      });
+    </script>
+
+    <!--
+      - Scroll Reveal Script
+    -->
+    <script>
+      // Scroll reveal animation
+      function setupScrollReveal() {
+        const elements = document.querySelectorAll(
+          ".weekly-projects-title, .weekly-project-item, .article-title, .timeline, .skill, .projects, .blog-posts, .contact-form"
+        );
+
+        function reveal() {
+          elements.forEach((element) => {
+            const windowHeight = window.innerHeight;
+            const elementTop = element.getBoundingClientRect().top;
+            const elementVisible = 150;
+
+            if (elementTop < windowHeight - elementVisible) {
+              element.classList.add("active");
+            }
+          });
+        }
+
+        window.addEventListener("scroll", reveal);
+        reveal(); // Initial check
+      }
+
+      // Setup scroll reveal when page loads
+      document.addEventListener("DOMContentLoaded", function () {
+        setupScrollReveal();
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+      integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"384eba9765c24f01b2f5178fc1872d6a","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
